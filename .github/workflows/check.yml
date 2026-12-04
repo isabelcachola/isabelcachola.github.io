@@ -34,3 +34,4 @@ jobs:
           --checks Links,Images,Scripts
           --allow-hash-href
           --swap-urls "^https\://isabelcachola.com:"
+          --ignore-urls "/^http:\/\/www\.mmds\.org/"

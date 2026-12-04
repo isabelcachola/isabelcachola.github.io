@@ -132,8 +132,10 @@ Then open http://localhost:4000. Restart the server after editing `_config.yml`.
 Run the same checks as CI:
 
 ```bash
-bundle exec jekyll build && bundle exec htmlproofer _site --disable-external --checks Links,Images,Scripts --allow-hash-href --swap-urls "^https\://isabelcachola.com:"
+bundle exec jekyll build && bundle exec htmlproofer _site --disable-external --checks Links,Images,Scripts --allow-hash-href --swap-urls "^https\://isabelcachola.com:" --ignore-urls "/^http:\/\/www\.mmds\.org/"
 ```
+
+The Data Mining textbook site (`mmds.org`) only works over plain HTTP, so it is exempt from the HTTPS check.
 
 For the yearly external link check, run the same command without `--disable-external`.
 

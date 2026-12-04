@@ -24,7 +24,7 @@ office_hours:
 
 canvas_url:                # TODO: Canvas course URL
 syllabus: /files/teaching/2026-fall/cosc3352/syllabus.pdf
-textbook: "Leskovec, Rajaraman and Ullman, [*Mining of Massive Datasets*](https://www.mmds.org/) (free online)"
+textbook: "Leskovec, Rajaraman and Ullman, [*Mining of Massive Datasets*](http://www.mmds.org/) (free online)"
 
 reminder:
   text: "the final exam is Thursday, Dec 10, 1:30-3:30 PM."
