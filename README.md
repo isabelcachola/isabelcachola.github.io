@@ -1,101 +1,144 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# isabelcachola.com
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+Personal and teaching site for Isabel Cachola, built with Jekyll and served by GitHub Pages from the `master` branch.
 
-# Getting Started
+Almost everything you'll edit is content in YAML or Markdown. The design (layouts, styles) rarely needs touching.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Edit site-wide configuration in `_config.yml` and double check that the `url` is the one that you just selected in the previous step and that `repository` reflects the correct path for your repository.
-1. Add your site content, upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## Where content lives
 
-See more info at https://academicpages.github.io/
+| Content | File |
+|---|---|
+| Name, title, email, profile links, **current term** | `_config.yml` (`author.*`, `current_term`) |
+| About text and the "Saying my name" callout | `_pages/home.md` |
+| Research areas on the home page | `_data/research_areas.yml` |
+| Publications | `_publications/<yyyy-mm-dd>-<slug>.md`, one per paper |
+| News (home page and `/news/`) | `_data/news.yml`, newest first |
+| Courses | `_data/courses/<slug>.yml` plus a stub in `_teaching/<slug>.md` |
+| Header links | `_data/navigation.yml` |
+| PDFs and other downloads | `files/` (the CV is `files/Academic_CV.pdf`) |
+| Colours, fonts, spacing | `_sass/_tokens.scss` only |
 
-### Additional Tutorials
+## How to
 
-Additional tutorials for working with the Academic Pages template can be found at the following sites:
-- https://jayrobwilliams.com/posts/2020/06/academic-website/
+### Add a paper
 
-## Running locally
+1. Copy an existing file in `_publications/` and rename it `<yyyy-mm-dd>-<short-slug>.md`.
+2. Set `date`, which decides the year heading. Set `title`, `authors` and `venue`, plus `venue_short` if the venue name is long.
+3. Fill in only the link fields you have: `paperurl`, `arxiv`, `github`, `demo`, `slides` and `bib`. A `paperurl` on `doi.org` is labelled **DOI**; any other is labelled **Paper**.
+4. Mark equal contribution with `*` and equal advising with `^` in `authors`. Your name is bolded automatically.
 
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+### Add news
 
-1. Clone the repository and made updates as detailed above.
+Add an item at the **top** of `_data/news.yml`:
 
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distributions and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try running `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stopping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
-
-```bash
-chmod -R 777 .
-docker compose up
+```yaml
+- year: 2027
+  category: Award          # Award, Press, Interview, Talk, Release, Milestone...
+  text: "Our paper [Title](https://...) won ..."
 ```
 
-You should now be able to access the website from `localhost:4000`.
+Links in news open in a new tab automatically. The home page shows the newest five.
 
-### Using the DevContainer in VS Code
+### Set up a new term
 
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
+About 15 minutes per course once you have the syllabus and schedule.
 
-# Maintenance
+1. Copy last term's `_data/courses/<slug>.yml` to the new slug, e.g. `cosc3337-spring-2027.yml`. `cosc3337-fall-2026.yml` documents every field.
+2. Update `slug`, `term` (e.g. `spring-2027`), `term_label`, `start`, room, time, office hours, **`canvas_url`**, `syllabus`, the `schedule` and `assignments` dates, and `reminder`.
+3. Add the stub `_teaching/<slug>.md`:
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+   ```yaml
+   ---
+   title: "Databases (COSC 3337, Spring 2027)"
+   course: cosc3337-spring-2027
+   permalink: /teaching/cosc3337-spring-2027/
+   ---
+   ```
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii), and additional maintainers would be welcome.
+4. Set `current_term` in `_config.yml`. The home page's "Teaching this ..." cards follow it.
+5. Put the syllabus and handouts under `files/teaching/<year>-<season>/<course>/`. **Never move earlier terms' files**, because Canvas and old emails link to them.
+6. If the nightly rebuild was paused, resume it (see below).
 
-## Bugfixes and enhancements
+Every course field is optional; leave out what you don't have and that part of the page disappears. Dates are `YYYY-MM-DD`.
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of the template to your fork as well.
+### Fill in a course schedule
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize, although [rebasing](https://git-scm.com/docs/git-rebase) the changes from this template will work along with manually [cherry picking](https://git-scm.com/docs/git-cherry-pick) the relevant commits. If you are not comfortable with the Git command line, you can save your various `.yml` configuration files and Markdown files, delete the repository, and fork it again. 
+```yaml
+schedule:
+  - { lecture: "5.1", date: 2026-09-21, topic: ER modeling, reading: Ch. 6,
+      materials: [{ label: Notes, url: /files/teaching/2026-fall/cosc3337/notes-5.1.pdf }] }
+  - { date: 2026-09-28, topic: "**Exam 1**", highlight: true }
+```
 
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
+Quote any value that contains a comma or a colon followed by a space. Otherwise the YAML breaks and the check fails.
 
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+"This week" is worked out at build time from assignment and project due dates over the next week, and the schedule shows the last two weeks onward with a "Show the full semester" button. The reminder banner hides itself after `reminder.until`.
+
+## Recurring checklists
+
+**End of term**
+- Remove the `reminder` from finished courses.
+- Pause the nightly rebuild if no course is running.
+- Leave the course page and files where they are; the course moves to "Earlier terms" by itself.
+
+**Once a year**
+- Run the external link check (below). Point dead press or news links at an archive.org copy rather than deleting the entry.
+- Update dependencies with `bundle update github-pages` and confirm the check workflow still passes.
+- Confirm the domain is on auto-renew, and that `_config.yml` identity fields (title, email, school) are current.
+
+**Content rules**
+- No student names, teams, grades or submissions on the public site; those stay in Canvas.
+- Check the publisher's terms before posting textbook slides publicly.
+- Compress PDFs before committing, and host large datasets elsewhere and link to them.
+- Give real photos alt text, keep headings in order and use descriptive link text (not "here").
+
+## Archiving an old course
+
+When a course is at least one full term old, its lecture files can move into one zip on a GitHub Release. The schedule and syllabus stay on the page.
+
+```bash
+scripts/archive-course.sh cosc3337-fall-2026 files/teaching/2026-fall/cosc3337 --dry-run
+```
+
+Run it without `--dry-run` when the output looks right. Then review the changes, commit, and open a pull request. Direct links to the removed files (from Canvas or email) stop working, which is why archiving waits a term. `REDESIGN_PLAN.md` §7 has the details.
+
+## Automation
+
+- **Check** (`.github/workflows/check.yml`): on every pull request and push to `master`, builds the site and runs `html-proofer` on internal links, images and scripts. A red check usually means a YAML typo or a broken link.
+- **Nightly rebuild** (`.github/workflows/nightly-rebuild.yml`): asks GitHub Pages to rebuild every night so "This week", the reminder and the schedule window move forward. To pause it between terms, set the repository variable `PAUSE_NIGHTLY_REBUILD` to `true` (Settings → Secrets and variables → Actions → Variables); delete it or set it to `false` to resume.
+
+## Previewing locally
+
+The site builds with the `github-pages` gem, which needs **Ruby 3.x** (not Ruby 4).
+
+```bash
+brew install ruby@3.3
+```
+
+```bash
+export PATH="$(brew --prefix ruby@3.3)/bin:$PATH"
+```
+
+```bash
+bundle install
+```
+
+```bash
+bundle exec jekyll serve -l
+```
+
+Then open http://localhost:4000. Restart the server after editing `_config.yml`.
+
+Run the same checks as CI:
+
+```bash
+bundle exec jekyll build && bundle exec htmlproofer _site --disable-external --checks Links,Images,Scripts --allow-hash-href --swap-urls "^https\://isabelcachola.com:"
+```
+
+For the yearly external link check, run the same command without `--disable-external`.
+
+With Docker instead: `docker compose up`, then open http://localhost:4000.
+
+## Credits
+
+Originally based on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template (MIT License, see `LICENSE`). The 2026 redesign replaced its theme; `REDESIGN_PLAN.md` records the decisions.

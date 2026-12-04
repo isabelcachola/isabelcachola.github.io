@@ -2,7 +2,7 @@
 # This file is NOT reloaded by `jekyll serve`; restart the server after editing.
 
 title       : "Isabel Cachola"
-description : "Assistant Professor of Computer Science at St. Edward's University. Natural language processing, text generation and summarization."
+description : "Assistant Professor of Computer Science at St. Edward's University. Human-centered natural language processing and artificial intelligence."
 locale      : "en-US"
 lang        : "en"
 url         : "https://isabelcachola.com"
@@ -54,14 +54,8 @@ exclude:
   - LICENSE
   - README.md
   - REDESIGN_PLAN.md
-  - markdown_generator
   - node_modules
-  - package.json
   - scripts
-  - talkmap
-  - talkmap.ipynb
-  - talkmap.py
-  - talkmap_out.ipynb
   - vendor
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"

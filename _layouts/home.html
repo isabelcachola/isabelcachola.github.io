@@ -27,7 +27,7 @@ layout: base
   <div class="hero__collage">
     {%- for photo in page.photos limit: 2 %}
     <figure class="photo photo--{{ forloop.index }}"{% unless photo.src %} aria-hidden="true"{% endunless %}>
-      {%- if photo.src %}<img src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" width="800" height="800">{% endif -%}
+      {%- if photo.src %}<img src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" width="675" height="900"{% if photo.position %} style="object-position: {{ photo.position }}"{% endif %}>{% endif -%}
     </figure>
     {%- endfor %}
     <span class="tape tape--1" aria-hidden="true"></span>

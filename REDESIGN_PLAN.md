@@ -170,7 +170,7 @@ Most ongoing work is content, not design. These rules keep that work cheap and s
 | Guardrail | What it does | Phase |
 |---|---|---|
 | **Check on every pull request** (`.github/workflows/check.yml`) | Runs `jekyll build` and `html-proofer` (internal links, missing alt text) on each PR and each push to `master`. A YAML typo fails the check visibly instead of leaving the live site stuck on an old version. Deployment is unchanged; this only checks. | 1 |
-| **Nightly rebuild during term** (`.github/workflows/nightly.yml`) | A scheduled job asks Pages to rebuild each night, so "This week", the reminder banner and the visible schedule window move forward without a push. It can be paused between terms. | 5 |
+| **Nightly rebuild during term** (`.github/workflows/nightly-rebuild.yml`) | A scheduled job asks Pages to rebuild each night, so "This week", the reminder banner and the visible schedule window move forward without a push. It can be paused between terms. | 5 |
 | **Dates entered once** | "This week" and the visible schedule window are computed from `schedule` and `assignments` dates. `reminder.until` hides the banner automatically. `this_week` is an override only. | 5 |
 | **Course layout stays backward compatible** | Every field the course layout reads is optional, with a sensible default or a hidden section. Old course data files (2022, 2024, 2026…) must keep building unchanged when the layout gains features. Archived terms are never edited for layout's sake. | 5 |
 | **Styles in one place** | Colors, type and spacing live only in `_sass/_tokens.scss`. Content files (Markdown/YAML) carry no inline styles or classes beyond the documented few. | 1 |
