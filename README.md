@@ -49,7 +49,7 @@ About 15 minutes per course once you have the syllabus and schedule.
 
    ```yaml
    ---
-   title: "Databases (COSC 3337, Spring 2027)"
+   title: "Database Theory and Applications (COSC 3337, Spring 2027)"
    course: cosc3337-spring-2027
    permalink: /teaching/cosc3337-spring-2027/
    ---

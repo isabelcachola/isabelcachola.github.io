@@ -1,5 +1,5 @@
 ---
-title: "Expressively vulgar: The socio-dynamics of vulgarity and its effects on sentiment analysis in social media"
+title: "Expressively Vulgar: The Socio-Dynamics of Vulgarity and Its Effects on Sentiment Analysis in Social Media"
 collection: publications
 permalink: /publication/2018-08-expressively-vulgar
 excerpt: 

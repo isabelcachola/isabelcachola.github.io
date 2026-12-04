@@ -1,5 +1,5 @@
 ---
-title: "Evaluating the Evaluators: Are readability metrics good measures of readability?"
+title: "Evaluating the Evaluators: Are Readability Metrics Good Measures of Readability?"
 collection: publications
 permalink: /publication/2025-11-09-eval-the-eval-readability
 excerpt: 

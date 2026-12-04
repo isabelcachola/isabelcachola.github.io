@@ -4,7 +4,8 @@ collection: publications
 permalink: /publication/2023-11-14-selecting-shopts-for-demographic-fairness
 excerpt: 
 date: 2024-11-15
-venue: 'The Third Workshop on NLP for Positive Impact at EMNLP'
+venue: 'Third Workshop on NLP for Positive Impact (NLP4PI) at EMNLP'
+venue_short: 'NLP4PI @ EMNLP'
 paperurl: 'https://aclanthology.org/2024.nlp4pi-1.4.pdf'
 awards: 
 authors: 'Carlos Aguirre, Kuleen Sasse, Isabel Cachola, Mark Dredze'
