@@ -1,0 +1,74 @@
+# News and press, newest first. The home page shows the first five; /news/ shows all.
+#   year:     shown as the date label and used to group the archive
+#   category: one of Milestone, Award, Press, Interview, Talk, Release
+#   text:     Markdown, one sentence
+#
+# To add an item, put it at the top of the list.
+
+- year: 2026
+  category: Award
+  text: Won the [Best Paper Award](https://www.cs.jhu.edu/news/johns-hopkins-team-wins-hcomp-2026-best-paper-award/) at HCOMP 2026.
+- year: 2026
+  category: Milestone
+  text: Joined [St. Edward's University](https://www.instagram.com/p/DcMn-iwkRGp/) as an Assistant Professor.
+- year: 2026
+  category: Milestone
+  text: Defended my [dissertation](https://jscholarship.library.jhu.edu/items/f7017b46-5f88-44a5-b289-954d3314ec5a).
+
+- year: 2024
+  category: Release
+  text: '["Introducing Semantic Reader"](https://www.semanticscholar.org/product/semantic-reader). AI2 Blog.'
+
+- year: 2023
+  category: Press
+  text: '["These tools help visually impaired scientists read data and journals"](https://www.nature.com/articles/d41586-023-00645-6) by Alla Katsnelson. Nature.'
+- year: 2023
+  category: Press
+  text: '["TLDRs Help to Cut Through the Clutter"](https://blog.allenai.org/tldrs-help-to-cut-through-the-clutter-3ad802caed93) by Dany Haddad. AI2 Blog.'
+
+- year: 2022
+  category: Interview
+  text: '["New voices in AI: Isabel Cachola"](https://aihub.org/2022/02/16/new-voices-in-ai-isabel-cachola/). Interview with Joe Daly. AIhub.'
+
+- year: 2021
+  category: Award
+  text: Won [Best Artifact Award](https://assets21.sigaccess.org/artifacts.html) at ASSETS 2021.
+- year: 2021
+  category: Talk
+  text: Keynote speaker at [NLP Summit 2021](https://www.nlpsummit.org/nlp-2021/).
+- year: 2021
+  category: Award
+  text: Named [National Center for Women & Information Technology (NCWIT)](https://www.aspirations.org/blog/national-center-women-information-technology-ncwit-selects-recipients-2021-ncwit-collegiate) Collegiate Award Honorable Mention.
+- year: 2021
+  category: Award
+  text: Named [NSF Graduate Research Fellowship Program](https://nsfgrfp.org/) Honorable Mention.
+
+- year: 2020
+  category: Interview
+  text: '["TL;DR - Extreme Summarization as a service with Isabel Cachola."](https://hanselminutes.com/763/tldr-extreme-summarization-as-a-service-with-isabel-cachola) Interview on The Hanselminutes Podcast with Scott Hanselman.'
+- year: 2020
+  category: Press
+  text: '["tl;dr: this AI sums up research papers in a sentence"](https://www.nature.com/articles/d41586-020-03277-2) by Jeffrey M. Perkel & Richard Van Noorden. Nature.'
+- year: 2020
+  category: Press
+  text: '["An AI helps you summarize the latest in AI"](https://www.technologyreview.com/2020/11/18/1012259/ai-summarizes-science-papers-ai2-semantic-scholar/) by Karen Hao. MIT Technology Review.'
+- year: 2020
+  category: Release
+  text: '["Introducing TLDRs on Semantic Scholar."](https://medium.com/ai2-blog/introducing-tldrs-on-semantic-scholar-f8310c51c1fb) Medium.'
+- year: 2020
+  category: Release
+  text: '[TLDRs are released on Semantic Scholar!](https://tldr.semanticscholar.org/) Semantic Scholar Landing Page.'
+- year: 2020
+  category: Interview
+  text: '["TLDR Generation of Scientific Documents."](https://www.youtube.com/watch?v=gMp9BxhMeHc) Interview with [DAIR.AI](https://dair.ai/).'
+
+- year: 2019
+  category: Award
+  text: Named [Dean's Honored Graduate with Distinction in Research](https://cns.utexas.edu/news/meet-the-32-dean-s-honored-graduates-for-2019).
+- year: 2019
+  category: Award
+  text: Received the [Aspire Award](https://cns.utexas.edu/student-life-organizations/council-for-diversity-engagement/aspire-awards/aspire-awards-recipients) for Research Excellence.
+
+- year: 2018
+  category: Press
+  text: '["Watch Your Mouth: Researching the Effects of Vulgarity in Social Media."](https://liberalarts.utexas.edu/public-affairs/news/watch-your-mouth-researching-the-effects-of-vulgarity-in-social-media) UT Austin College of Liberal Arts Newsletter.'

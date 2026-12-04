@@ -1,0 +1,10 @@
+# Course data for one offering. Phase 5 adds the schedule, assignments and
+# project fields; see REDESIGN_PLAN.md section 4 for the full shape.
+slug: cosc3352-fall-2026
+code: COSC 3352
+title: Data Mining and Analysis
+term: fall-2026
+term_label: Fall 2026
+school: St. Edward's University
+blurb: Data cleaning, high-dimensional data, classification and regression, and privacy and ethics in data work.
+days: 

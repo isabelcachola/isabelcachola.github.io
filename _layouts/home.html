@@ -1,0 +1,103 @@
+---
+layout: base
+---
+{%- assign a = site.author -%}
+{%- assign term_season = site.current_term | split: '-' | first -%}
+<main id="main">
+
+<section class="wrap hero">
+  <div class="hero__text">
+    <div>
+      <div class="hero__greeting script" aria-hidden="true">{{ page.greeting }}</div>
+      <h1 class="hero__name">{{ a.name }}</h1>
+    </div>
+    <p class="hero__tagline">{{ page.tagline }}</p>
+    <div class="btn-row">
+      <a class="btn btn--primary" href="{{ '/teaching/' | relative_url }}">View my courses</a>
+      <a class="btn btn--wine" href="{{ '/publications/' | relative_url }}">Publications</a>
+    </div>
+    <div class="link-row">
+      <a href="mailto:{{ a.email }}">Email</a>
+      <a href="{{ a.googlescholar }}">Google Scholar</a>
+      <a href="{{ a.semantic }}">Semantic Scholar</a>
+      <a href="https://github.com/{{ a.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ a.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
+  <div class="hero__collage">
+    {%- for photo in page.photos limit: 2 %}
+    <figure class="photo photo--{{ forloop.index }}"{% unless photo.src %} aria-hidden="true"{% endunless %}>
+      {%- if photo.src %}<img src="{{ photo.src | relative_url }}" alt="{{ photo.alt }}" width="800" height="800">{% endif -%}
+    </figure>
+    {%- endfor %}
+    <span class="tape tape--1" aria-hidden="true"></span>
+    <span class="tape tape--raspberry tape--2" aria-hidden="true"></span>
+    {% include stars.html class="hero__stars" %}
+  </div>
+</section>
+
+{% include section-band.html id="about" title="About" %}
+<section class="wrap home-section about">
+  <div class="about__text">
+    {{ content }}
+  </div>
+  <aside class="callout about__callout" aria-labelledby="say-name">
+    <h3 class="callout__title" id="say-name">Saying my name</h3>
+    <p><a href="{{ page.pronunciation_url }}">Here</a> is how to pronounce my last name. Click the listen button on the left side.</p>
+    <hr class="rule">
+    <p class="about__contact">{{ a.location }} &middot; <a href="mailto:{{ a.email }}">{{ a.email }}</a></p>
+  </aside>
+</section>
+
+{% include section-band.html id="research" title="Research" %}
+<section class="wrap home-section stack">
+  <p class="measure">{{ page.research_intro }}</p>
+  <div class="grid-3">
+    {%- for area in site.data.research_areas %}
+    <div class="card">
+      <h3 class="card__title">{{ area.title }}</h3>
+      {%- if area.blurb %}<p>{{ area.blurb }}</p>{% endif %}
+    </div>
+    {%- endfor %}
+  </div>
+  <div><a class="more-link" href="{{ '/publications/' | relative_url }}">All publications</a></div>
+</section>
+
+{%- assign current_courses = "" | split: "" -%}
+{%- for pair in site.data.courses -%}
+  {%- if pair[1].term == site.current_term -%}{%- assign current_courses = current_courses | push: pair[1] -%}{%- endif -%}
+{%- endfor -%}
+{%- assign current_courses = current_courses | sort: 'code' -%}
+{%- if current_courses.size > 0 %}
+{% capture season %}this {{ term_season }}{% endcapture %}
+{% include section-band.html id="teaching" title="Teaching" script=season %}
+<section class="wrap home-section stack">
+  <div class="grid-3">
+    {%- for course in current_courses %}
+    {%- assign course_page = site.teaching | where: 'course', course.slug | first %}
+    <div class="card--wine course-card">
+      <div class="course-card__code">{{ course.code }}</div>
+      <h3 class="course-card__title">{{ course.title }}</h3>
+      {%- if course_page %}
+      <a class="btn btn--primary" href="{{ course_page.url | relative_url }}">Course site<span class="visually-hidden">: {{ course.title }}</span></a>
+      {%- else %}
+      <a class="btn btn--primary" href="{{ '/teaching/' | relative_url }}">Course details<span class="visually-hidden">: {{ course.title }}</span></a>
+      {%- endif %}
+    </div>
+    {%- endfor %}
+  </div>
+  <div><a class="more-link" href="{{ '/teaching/' | relative_url }}">All teaching</a></div>
+</section>
+{%- endif %}
+
+{% include section-band.html id="news" title="News" %}
+<section class="wrap home-section home-section--news stack">
+  {%- assign latest = site.data.news | slice: 0, 5 %}
+  {% include news-list.html items=latest %}
+  {%- assign news_page = site.pages | where: 'url', '/news/' | first %}
+  {%- if news_page %}
+  <div><a class="more-link" href="{{ news_page.url | relative_url }}">All news</a></div>
+  {%- endif %}
+</section>
+
+</main>

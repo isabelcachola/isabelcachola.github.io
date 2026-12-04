@@ -1,0 +1,8 @@
+# Research area cards on the home page. `blurb` is optional: a card with no
+# blurb shows just its title.
+- title: Text generation
+  blurb:   # TODO: one-line description
+- title: Summarization
+  blurb:   # TODO: one-line description
+- title: NLP evaluation
+  blurb:   # TODO: one-line description

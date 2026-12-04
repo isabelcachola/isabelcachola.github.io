@@ -18,7 +18,7 @@
 }
 
 .band--section .band__inner { padding-top: 1.125rem; padding-bottom: 1.125rem; }
-.band--section h2 { margin: 0; font-size: 2.25rem; } // 36px
+.band--section h2 { display: block; margin: 0 auto; font-size: 2.25rem; } // 36px
 
 .band .stars { flex: 0 0 auto; width: clamp(3.25rem, 7vw, 5.25rem); height: auto; }
 

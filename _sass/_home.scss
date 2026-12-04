@@ -1,0 +1,96 @@
+// Home page: hero, about, teaching cards, news rows.
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3rem;
+  padding-top: 4.5rem;
+  padding-bottom: 4rem;
+}
+
+.hero__text {
+  flex: 1 1 30rem;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero__greeting { font-size: 2.5rem; line-height: 1; }
+
+.hero__name {
+  margin: 0.25rem 0 0;
+  font-size: clamp(3.25rem, 7vw, 5.5rem); // 52-88px
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.hero__tagline { margin: 0; font-size: 1.4375rem; line-height: 1.45; } // 23px
+.hero__tagline mark { background: var(--c-blush); color: inherit; padding: 0.125rem 0.25rem; }
+
+.hero__collage {
+  flex: 1 1 18.75rem;
+  max-width: 26.25rem;
+  position: relative;
+  aspect-ratio: 420 / 430;
+}
+
+.photo--1 { left: 2.5%; top: 4.5%; right: 38%; bottom: 25.5%; transform: rotate(-5deg); background: var(--c-rose); }
+.photo--2 { left: 45%; top: 46.5%; right: 3%; bottom: 4.5%; transform: rotate(4deg); background: var(--c-ballet); }
+
+.tape--1 { left: 19%; top: 1%; width: 26%; transform: rotate(-9deg); }
+.tape--2 { left: 75%; top: 43%; width: 22%; height: 1.75rem; transform: rotate(22deg); }
+
+.hero__stars { position: absolute; left: 14%; top: 78%; width: 6rem; height: auto; }
+
+.home-section {
+  padding-top: 3rem;
+  padding-bottom: 3.5rem;
+}
+.home-section--news { padding-top: 2.5rem; padding-bottom: 4rem; }
+
+.stack { display: flex; flex-direction: column; gap: 1.5rem; }
+.stack > * { margin: 0; }
+
+.measure { max-width: 47.5rem; }
+
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem 3.5rem;
+}
+.about__text { flex: 999 1 32.5rem; min-width: 0; }
+.about__text p { margin: 0 0 1rem; }
+.about__text p:last-child { margin-bottom: 0; }
+.about__callout { flex: 1 1 17.5rem; align-self: flex-start; }
+.about__callout p { margin: 0; font-size: var(--fs-small); }
+.about__contact { font-family: var(--f-ui); font-weight: 500; font-size: var(--fs-ui) !important; }
+
+.course-card__code {
+  font-family: var(--f-ui);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.course-card__title {
+  flex: 1;
+  margin: 0;
+  font-size: 1.875rem; // 30px
+  line-height: 1.15;
+}
+.course-card .btn { width: 100%; min-height: 2.875rem; font-size: 1.125rem; }
+.course-card .btn:hover { background: var(--c-cream); color: var(--c-wine); }
+.course-card :focus-visible { outline-color: var(--c-cream); }
+
+// News rows (home and /news/)
+.news-list { margin: 0; padding: 0; list-style: none; }
+.news-list__item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--c-rose);
+}
+.news-list__year { flex: 0 0 3.5rem; font-size: var(--fs-ui); padding-top: 0.1875rem; }
+.news-list__text { flex: 1 1 20rem; min-width: 0; }

@@ -25,7 +25,7 @@ a:hover { color: var(--c-wine); }
 h1, h2, h3, h4 { font-family: var(--f-display); font-weight: 400; line-height: 1.2; }
 
 .wrap {
-  max-width: var(--col);
+  max-width: calc(var(--col) + 2 * var(--gutter));
   margin: 0 auto;
   padding-left: var(--gutter);
   padding-right: var(--gutter);
