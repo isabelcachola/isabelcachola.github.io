@@ -19,5 +19,55 @@ class_time:
 
 textbook: "Russell and Norvig, *Artificial Intelligence: A Modern Approach*, 4th edition (Prentice Hall, 2021)"
 
-schedule_intro: Eight programming assignments in Python and Jupyter notebooks, three take-home quizzes and five discussion days. There was no midterm or final exam.
-schedule_url: "https://docs.google.com/spreadsheets/d/1p8OzUGq4bRD-86f3fQokyt0C5dYKZJmG7m76RJrN9Dk/edit?gid=0"
+schedule_intro: Readings are sections of Russell and Norvig. Coursework was eight programming assignments in Python and Jupyter notebooks, three take-home quizzes and five discussions; there was no midterm or final exam.
+schedule:
+  - { lecture: "1.1", date: 2024-08-27, topic: Introduction to AI }
+  - { lecture: "1.2", date: 2024-08-29, topic: Classical search, reading: "§3.1-3.6" }
+  - { lecture: "2.1", date: 2024-09-03, topic: Adversarial search, reading: "§5.2-5.3" }
+  - { lecture: "2.2", date: 2024-09-05, topic: Non-deterministic game play }
+  - { date: 2024-09-10, topic: "Discussion: the future of AI" }
+  - { date: 2024-09-12, topic: "**Quiz 1**, take-home (no class)", highlight: true }
+  - { lecture: "4.1", date: 2024-09-17, topic: Markov decision processes, reading: "§17.2" }
+  - { lecture: "4.2", date: 2024-09-19, topic: Hidden Markov models, reading: "§14.1-14.3" }
+  - { lecture: "5.1", date: 2024-09-24, topic: Reinforcement learning, reading: "§22.1-22.5" }
+  - { lecture: "5.2", date: 2024-09-26, topic: Logic and planning, reading: "§7.1-7.4, 11.1-11.3" }
+  - { date: 2024-10-01, topic: Discussion }
+  - { date: 2024-10-03, topic: "**Quiz 2**, take-home (no class)", highlight: true }
+  - { date: 2024-10-08, topic: "No class (cancelled)" }
+  - { lecture: "7.1", date: 2024-10-10, topic: Constraint satisfaction problems, reading: "§6.1-6.5" }
+  - { lecture: "8.1", date: 2024-10-15, topic: Machine learning, reading: "§19.1-19.6" }
+  - { date: 2024-10-17, topic: "Fall break, no class" }
+  - { date: 2024-10-22, topic: Discussion }
+  - { date: 2024-10-24, topic: "**Quiz 3**, take-home (no class)", highlight: true }
+  - { lecture: "10.1", date: 2024-10-29, topic: Unsupervised learning }
+  - { lecture: "10.2", date: 2024-10-31, topic: Decision trees, reading: "§19.3" }
+  - { lecture: "11.1", date: 2024-11-05, topic: Perceptron }
+  - { lecture: "11.2", date: 2024-11-07, topic: Neural networks (MLPs), reading: "§21.1" }
+  - { lecture: "12.1", date: 2024-11-12, topic: "Guest lecture: AI in industry" }
+  - { date: 2024-11-14, topic: "No class (cancelled)" }
+  - { lecture: "13.1", date: 2024-11-19, topic: Neural networks beyond MLPs }
+  - { lecture: "13.2", date: 2024-11-21, topic: "Guest lecture: ethics in AI" }
+  - { date: 2024-11-26, topic: "Fall recess, no class" }
+  - { date: 2024-11-28, topic: "Fall recess, no class" }
+  - { lecture: "15.1", date: 2024-12-03, topic: Natural language processing }
+  - { date: 2024-12-05, topic: "Discussion: NLP tutorial (on Zoom)" }
+
+assignments_title: Graded work
+assignments_label: Item
+assignments:
+  - { id: Assignment 1, due: 2024-09-12 }
+  - { id: Quiz 1, due: 2024-09-12 }
+  - { id: Discussion 1, due: 2024-09-17 }
+  - { id: Assignment 2, due: 2024-09-26 }
+  - { id: Quiz 2, due: 2024-10-03 }
+  - { id: Discussion 2, due: 2024-10-08 }
+  - { id: Assignment 3, due: 2024-10-10 }
+  - { id: Assignment 4, due: 2024-10-24 }
+  - { id: Quiz 3, due: 2024-10-24 }
+  - { id: Discussion 3, due: 2024-10-29 }
+  - { id: Assignment 5, due: 2024-11-07 }
+  - { id: Discussion 4, due: 2024-11-12 }
+  - { id: Assignment 6, due: 2024-11-21 }
+  - { id: Assignment 7, due: 2024-12-05 }
+  - { id: Discussion 5, due: 2024-12-05 }
+  - { id: Assignment 8, due: 2024-12-16 }
