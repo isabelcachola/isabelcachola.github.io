@@ -23,6 +23,12 @@ My research interests are in Natural Language Processing. In particular, I am in
 News
 ======
 
+2026
+---
+- Defended my [dissertation](https://jscholarship.library.jhu.edu/items/f7017b46-5f88-44a5-b289-954d3314ec5a){: target="_blank"}.
+- Joined [St. Edward's University](https://www.instagram.com/p/DcMn-iwkRGp/){: target="_blank"} as an Assistant Professor.
+- Won the [Best Paper Award](https://www.cs.jhu.edu/news/johns-hopkins-team-wins-hcomp-2026-best-paper-award/){: target="_blank"} at HCOMP 2026.
+
 2024
 ---
 - ["Introducing Semantic Reader"](https://www.semanticscholar.org/product/semantic-reader?utm_medium=email&_hsenc=p2ANqtz--b8GtUVxDC_e8lgH2rcDFInXx7-hJ0NCmd0Pd0FSG14xQQFgM1_wUij7ykTGkfk-6mefxmkAJwnE68Vbpfe73ONNrXIw&_hsmi=277578373&utm_content=277579005&utm_source=hs_email#skimming). AI2 Blog.
