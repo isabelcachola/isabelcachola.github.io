@@ -3,7 +3,7 @@
   {%- for item in include.items %}
   <li class="news-list__item">
     <span class="news-list__year label">{{ item.year }}</span>
-    <div class="news-list__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    <div class="news-list__text">{% include news-text.html text=item.text %}</div>
   </li>
   {%- endfor %}
 </ul>

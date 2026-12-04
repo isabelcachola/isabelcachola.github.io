@@ -28,3 +28,13 @@
   font-weight: 400;
 }
 .band h2 .script { font-size: 1.875rem; } // 30px
+
+.band h1 .script { font-size: 0.72em; }
+
+// Tape strip in a title band (static, not absolutely positioned).
+.band .band__tape {
+  position: static;
+  flex: 0 0 auto;
+  width: clamp(3.5rem, 9vw, 6.875rem);
+  transform: rotate(-7deg);
+}

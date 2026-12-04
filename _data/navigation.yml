@@ -10,7 +10,7 @@ main:
     url: /teaching/
     match: [/teaching/]
   - title: News
-    url: /#news          # becomes /news/ in Phase 4
+    url: /news/
     match: [/news/]
   - title: CV
     url: /files/Academic_CV.pdf
