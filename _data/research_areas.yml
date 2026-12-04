@@ -1,0 +1,8 @@
+# Research area cards on the home page. `blurb` is optional: a card with no
+# blurb shows just its title.
+- title: Controllable generation
+  blurb:
+- title: Human-computer interaction
+  blurb:
+- title: NLP evaluation
+  blurb:

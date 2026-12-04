@@ -1,13 +1,14 @@
 ---
-title: "Expressively vulgar: The socio-dynamics of vulgarity and its effects on sentiment analysis in social media"
+title: "Expressively Vulgar: The Socio-Dynamics of Vulgarity and Its Effects on Sentiment Analysis in Social Media"
 collection: publications
 permalink: /publication/2018-08-expressively-vulgar
 excerpt: 
 date: 2018-10-01
 venue: 'Conference on Computational Linguistics (COLING)'
+venue_short: 'COLING'
 paperurl: 'https://aclanthology.org/C18-1248/'
 awards: "Area Chair Favorite"
-authors: 'Isabel Cachola*, Eric Holgate*, Daniel Preotiuc-Pietro, Jessy Li.'
+authors: 'Isabel Cachola*, Eric Holgate*, Daniel Preotiuc-Pietro, Jessy Li'
 github: https://github.com/ericholgate/vulgartwitter
 demo: 
 slides: /files/COLING-2018.pdf

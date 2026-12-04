@@ -1,0 +1,23 @@
+---
+layout: base
+---
+<div class="band">
+  <div class="wrap band__inner">
+    <h1>{{ page.title }}{% if page.title_script %} <span class="script">{{ page.title_script }}</span>{% endif %}</h1>
+    {%- if page.decor == 'tape' %}
+    <span class="tape band__tape" aria-hidden="true"></span>
+    {%- elsif page.decor != false %}
+    {% include stars.html %}
+    {%- endif %}
+  </div>
+</div>
+<main id="main" class="wrap page-main">
+  {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
+  {%- if page.wide %}
+  {{ content }}
+  {%- else %}
+  <div class="prose">
+    {{ content }}
+  </div>
+  {%- endif %}
+</main>

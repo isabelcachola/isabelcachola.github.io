@@ -1,0 +1,9 @@
+{%- comment -%}
+  Renders one news item's Markdown text. Links open in a new tab, with
+  hidden text telling screen-reader users so.
+  Usage: include news-text.html text=item.text
+{%- endcomment -%}
+{%- assign new_tab = '<span class="visually-hidden"> (opens in a new tab)</span></a>' -%}
+{{- include.text | markdownify | remove: '<p>' | remove: '</p>' | strip
+    | replace: '<a href=', '<a target="_blank" rel="noopener" href='
+    | replace: '</a>', new_tab -}}

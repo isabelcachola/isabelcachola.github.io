@@ -1,0 +1,21 @@
+---
+title: News
+title_script: "& press"
+permalink: /news/
+decor: tape
+wide: true
+---
+{%- assign years = site.data.news | group_by: 'year' -%}
+{%- for year in years %}
+<section class="year-group" aria-labelledby="y{{ year.name }}">
+  <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+  <ul class="year-group__items">
+    {%- for item in year.items %}
+    <li class="news-row">
+      <span class="news-row__category label">{{ item.category }}</span>
+      <div class="news-row__text">{% include news-text.html text=item.text %}</div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

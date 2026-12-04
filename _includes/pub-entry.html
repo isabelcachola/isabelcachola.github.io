@@ -1,0 +1,39 @@
+{%- comment -%}
+  One publication. Usage: include pub-entry.html pub=doc
+  Long author lists (more than 12) show the first three names and Isabel,
+  with the full list behind a disclosure.
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign anchor = pub.url | split: '/' | last -%}
+{%- assign me = site.author.name -%}
+{%- assign me_bold = '<strong>' | append: me | append: '</strong>' -%}
+{%- assign authors_text = pub.authors | strip | remove_last: '.' -%}
+{%- assign names = authors_text | split: ', ' -%}
+{%- assign title_url = pub.paperurl | default: pub.arxiv -%}
+<article class="pub" id="{{ anchor }}">
+  <h3 class="pub__title">{% if title_url %}<a href="{{ title_url | relative_url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+  <div class="pub__authors">
+    {%- if names.size > 12 -%}
+      {%- assign shown = names | slice: 0, 3 | join: ', ' -%}
+      {{ shown | replace: me, me_bold }}{% unless shown contains me %}, &hellip; {{ me_bold }}{% endunless %}, &hellip; {{ names | last }}
+      <details class="pub__all-authors">
+        <summary>All {{ names.size }} authors</summary>
+        {{ authors_text | replace: me, me_bold }}
+      </details>
+    {%- else -%}
+      {{ authors_text | replace: me, me_bold }}
+    {%- endif -%}
+  </div>
+  <div class="pub__venue">{{ pub.venue_short | default: pub.venue }}{% if pub.awards and pub.awards != '' %} <span class="pub__award">{{ pub.awards }}</span>{% endif %}</div>
+  <div class="pub__links">
+    {%- if pub.paperurl and pub.paperurl != pub.arxiv %}
+      {%- if pub.paperurl contains 'doi.org/' %}<a href="{{ pub.paperurl }}">DOI<span class="visually-hidden">: {{ pub.title }}</span></a>
+      {%- else %}<a href="{{ pub.paperurl | relative_url }}">Paper<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+    {%- endif %}
+    {%- if pub.arxiv %}<a href="{{ pub.arxiv }}">ArXiv<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+    {%- if pub.github %}<a href="{{ pub.github }}">GitHub<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+    {%- if pub.demo %}<a href="{{ pub.demo }}">Demo<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+    {%- if pub.slides %}<a href="{{ pub.slides | relative_url }}">Slides<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+    {%- if pub.bib %}<a href="{{ pub.bib }}">Bib<span class="visually-hidden">: {{ pub.title }}</span></a>{% endif %}
+  </div>
+</article>

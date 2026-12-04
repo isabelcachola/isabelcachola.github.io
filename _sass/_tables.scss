@@ -1,0 +1,29 @@
+// Tables scroll sideways inside their own box; the page never scrolls horizontally.
+.table-wrap { overflow-x: auto; }
+
+.table-wrap > table,
+.prose table {
+  width: 100%;
+  min-width: 42.5rem; // 680px
+  border-collapse: collapse;
+  background: var(--c-white);
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--c-rose);
+}
+
+th {
+  font-family: var(--f-ui);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--c-blush);
+  border-bottom: 2px solid var(--c-wine);
+}
+
+tr.is-highlight { background: var(--c-blush); }

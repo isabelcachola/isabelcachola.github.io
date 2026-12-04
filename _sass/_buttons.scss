@@ -1,0 +1,38 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.125rem; // 50px
+  padding: 0 1.625rem;
+  border: 0;
+  border-radius: var(--radius);
+  font-family: var(--f-display);
+  font-size: 1.1875rem; // 19px
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+// One primary (raspberry) button per screen.
+.btn--primary { background: var(--c-raspberry); color: var(--c-white); }
+.btn--primary:hover { background: var(--c-wine); color: var(--c-cream); }
+
+.btn--wine { background: var(--c-wine); color: var(--c-cream); }
+.btn--wine:hover { background: var(--c-raspberry); color: var(--c-white); }
+
+.btn--cream { background: var(--c-cream); color: var(--c-wine); }
+.btn--cream:hover { background: var(--c-white); color: var(--c-wine); }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.875rem; }
+
+// "All publications" style: display-font link with a thick raspberry underline.
+.more-link {
+  display: inline-block;
+  padding-bottom: 0.125rem;
+  font-family: var(--f-display);
+  font-size: 1.25rem; // 20px
+  color: var(--c-wine);
+  text-decoration: none;
+  border-bottom: 3px solid var(--c-raspberry);
+}
+.more-link:hover { color: var(--c-raspberry); }

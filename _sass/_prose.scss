@@ -1,0 +1,17 @@
+// Page body: the content column under a title band.
+.page-main {
+  padding-top: 2.5rem;
+  padding-bottom: 4.5rem;
+}
+
+// Markdown-rendered content.
+.prose { max-width: 47.5rem; }
+.prose > :first-child { margin-top: 0; }
+.prose p, .prose ul, .prose ol { margin: 0 0 1rem; }
+.prose h2 { margin: 2.5rem 0 0.75rem; font-size: 2.125rem; }  // 34px
+.prose h3 { margin: 2rem 0 0.5rem; font-size: 1.5rem; }
+.prose li { margin-bottom: 0.25rem; }
+.prose .table-wrap, .prose > table { margin: 0 0 1.5rem; }
+.prose > table { display: block; overflow-x: auto; }
+
+.lead { font-size: var(--fs-lead); }

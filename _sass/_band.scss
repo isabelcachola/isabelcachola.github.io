@@ -1,0 +1,40 @@
+// Ballet-pink band behind every page title (h1) and home-page section title (h2).
+
+.band { background: var(--c-ballet); }
+
+.band__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1.75rem;
+  padding-bottom: 1.75rem;
+}
+
+.band h1 {
+  margin: 0;
+  font-size: clamp(2.375rem, 6vw, 3.25rem); // 38-52px
+  line-height: 1.1;
+}
+
+.band--section .band__inner { padding-top: 1.125rem; padding-bottom: 1.125rem; }
+.band--section h2 { display: block; margin: 0 auto; font-size: 2.25rem; } // 36px
+
+.band .stars { flex: 0 0 auto; width: clamp(3.25rem, 7vw, 5.25rem); height: auto; }
+
+.script {
+  font-family: var(--f-script);
+  color: var(--c-raspberry);
+  font-weight: 400;
+}
+.band h2 .script { font-size: 1.875rem; } // 30px
+
+.band h1 .script { font-size: 0.72em; }
+
+// Tape strip in a title band (static, not absolutely positioned).
+.band .band__tape {
+  position: static;
+  flex: 0 0 auto;
+  width: clamp(3.5rem, 9vw, 6.875rem);
+  transform: rotate(-7deg);
+}

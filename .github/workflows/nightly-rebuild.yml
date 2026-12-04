@@ -1,0 +1,26 @@
+# Rebuilds the site every night so course pages move on by themselves:
+# "This week", the reminder banner, the schedule window and upcoming project
+# milestones are all worked out from dates at build time.
+#
+# Pause it between terms without editing this file: in the repository's
+# Settings > Secrets and variables > Actions > Variables, set
+# PAUSE_NIGHTLY_REBUILD to true (set it back to false, or delete it, to resume).
+name: Nightly rebuild
+
+on:
+  schedule:
+    - cron: "5 6 * * *"   # 06:05 UTC = just after midnight in Austin (CST)
+  workflow_dispatch:
+
+permissions:
+  pages: write
+
+jobs:
+  rebuild:
+    if: vars.PAUSE_NIGHTLY_REBUILD != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask GitHub Pages to rebuild the site
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

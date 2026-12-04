@@ -1,0 +1,77 @@
+# One course offering. See cosc3337-fall-2026.yml for the full set of fields
+# and REDESIGN_PLAN.md section 4 for how to fill them in.
+
+slug: cosc3340-fall-2026
+code: COSC 3340
+title: Introduction to Artificial Intelligence
+term: fall-2026
+term_label: Fall 2026
+start: 2026-08-24          # first day of term; orders terms on /teaching/
+school: St. Edward's University
+blurb: Search, Markov decision processes and reinforcement learning, machine learning, neural networks and language models, with hands-on coding assignments.
+days: Tue / Thu
+
+instructor:
+  name: Dr. Isabel Cachola
+  email: icachola@stedwards.edu
+  office: JBWS 281
+class_time:
+  days: Tuesdays and Thursdays
+  time: 9:30-10:45 AM
+  room: JBWS 165
+office_hours:
+  times: Mon 11 AM-12 PM, Thu 3-4 PM
+
+canvas_url:                # TODO: Canvas course URL
+syllabus: /files/teaching/2026-fall/cosc3340/syllabus.pdf
+textbook: "Poole and Mackworth, [*Artificial Intelligence: Foundations of Computational Agents*](https://artint.info/), 3rd edition (free online)"
+
+reminder:
+  text: "the final exam is Tuesday, Dec 8, 9:00-11:00 AM."
+  until: 2026-12-08        # hidden after this date
+
+schedule_intro: The schedule is tentative; Canvas has the latest dates.
+schedule:
+  - { lecture: "1.1", date: 2026-08-25, topic: Class introduction and the history of AI }
+  - { lecture: "1.2", date: 2026-08-27, topic: Intelligent agents }
+  - { lecture: "2.1", date: 2026-09-01, topic: "Discussion: AI usage policy" }
+  - { lecture: "2.2", date: 2026-09-03, topic: Problem spaces }
+  - { lecture: "3.1", date: 2026-09-08, topic: Uninformed search }
+  - { lecture: "3.2", date: 2026-09-10, topic: Informed search }
+  - { lecture: "4.1", date: 2026-09-15, topic: Adversarial search }
+  - { lecture: "4.2", date: 2026-09-17, topic: Probability }
+  - { lecture: "5.1", date: 2026-09-22, topic: Markov decision processes }
+  - { lecture: "5.2", date: 2026-09-24, topic: Reinforcement learning }
+  - { date: 2026-09-29, topic: No class }
+  - { lecture: "6.1", date: 2026-10-01, topic: CPD Networking 101 }
+  - { lecture: "7.1", date: 2026-10-06, topic: "Reinforcement learning, part 2" }
+  - { lecture: "7.2", date: 2026-10-08, topic: Hidden Markov models }
+  - { lecture: "8.1", date: 2026-10-13, topic: Midterm review }
+  - { date: 2026-10-15, topic: "**Midterm**", highlight: true }
+  - { lecture: "9.1", date: 2026-10-20, topic: Naive Bayes }
+  - { lecture: "9.2", date: 2026-10-22, topic: Unsupervised learning }
+  - { lecture: "10.1", date: 2026-10-27, topic: AI ethics }
+  - { lecture: "10.2", date: 2026-10-29, topic: Decision trees and k-nearest neighbors }
+  - { lecture: "11.1", date: 2026-11-03, topic: Overfitting }
+  - { date: 2026-11-05, topic: "No class (cancelled)" }
+  - { lecture: "12.1", date: 2026-11-10, topic: Perceptron }
+  - { lecture: "12.2", date: 2026-11-12, topic: Logistic regression and gradient descent }
+  - { lecture: "13.1", date: 2026-11-17, topic: Neural networks (MLPs) }
+  - { lecture: "13.2", date: 2026-11-19, topic: Language models }
+  - { date: 2026-11-24, topic: Reserve day }
+  - { date: 2026-11-26, topic: "Thanksgiving break, no class" }
+  - { lecture: "15.1", date: 2026-12-01, topic: Language model tutorial }
+  - { lecture: "15.2", date: 2026-12-03, topic: Final exam review }
+  - { date: 2026-12-08, topic: "**Final exam**, 9:00-11:00 AM", highlight: true }
+
+assignments_label: Assignment
+assignments:
+  - { id: Writing 1, topic: AI usage policy, due: 2026-08-30 }
+  - { id: CA 1, topic: Agents, due: 2026-09-06 }
+  - { id: CA 2, topic: Search, due: 2026-09-27 }
+  - { id: CA 3, topic: MDPs and reinforcement learning, due: 2026-10-11 }
+  - { id: CA 4, topic: Machine learning, due: 2026-11-15 }
+  - { id: Writing 2, topic: Ethics paper, due: 2026-11-22 }
+  - { id: CA 5, topic: Neural networks, due: 2026-12-06 }
+
+resources: []

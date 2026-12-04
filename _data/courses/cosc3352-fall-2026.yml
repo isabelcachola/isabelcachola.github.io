@@ -1,0 +1,77 @@
+# One course offering. See cosc3337-fall-2026.yml for the full set of fields
+# and REDESIGN_PLAN.md section 4 for how to fill them in.
+
+slug: cosc3352-fall-2026
+code: COSC 3352
+title: Introduction to Data Mining and Analysis
+term: fall-2026
+term_label: Fall 2026
+start: 2026-08-24          # first day of term; orders terms on /teaching/
+school: St. Edward's University
+blurb: Similarity, frequent itemsets, link analysis, clustering and dimensionality reduction, with homeworks and three data projects.
+days: Mon / Wed
+
+instructor:
+  name: Dr. Isabel Cachola
+  email: icachola@stedwards.edu
+  office: JBWS 281
+class_time:
+  days: Mondays and Wednesdays
+  time: 2:00-3:15 PM
+  room: JBWS 262
+office_hours:
+  times: Tue 11 AM-12 PM, Thu 4-5 PM
+
+canvas_url:                # TODO: Canvas course URL
+syllabus: /files/teaching/2026-fall/cosc3352/syllabus.pdf
+textbook: "Leskovec, Rajaraman and Ullman, [*Mining of Massive Datasets*](http://www.mmds.org/) (free online)"
+
+reminder:
+  text: "the final exam is Thursday, Dec 10, 1:30-3:30 PM."
+  until: 2026-12-10        # hidden after this date
+
+schedule_intro: The schedule is tentative; Canvas has the latest dates.
+schedule:
+  - { lecture: "1.1", date: 2026-08-24, topic: Introduction and big data }
+  - { lecture: "1.2", date: 2026-08-26, topic: Data tools in Python }
+  - { lecture: "2.1", date: 2026-08-31, topic: Similarity and distance }
+  - { lecture: "2.2", date: 2026-09-02, topic: Model performance }
+  - { date: 2026-09-07, topic: "Labor Day, no class" }
+  - { lecture: "3.1", date: 2026-09-09, topic: Data sources }
+  - { lecture: "4.1", date: 2026-09-14, topic: Data cleaning }
+  - { lecture: "4.2", date: 2026-09-16, topic: Exploratory data analysis }
+  - { lecture: "5.1", date: 2026-09-21, topic: Market basket analysis }
+  - { lecture: "5.2", date: 2026-09-23, topic: Midterm review }
+  - { date: 2026-09-28, topic: "Study period, no class" }
+  - { date: 2026-09-30, topic: "**Midterm**", highlight: true }
+  - { lecture: "7.1", date: 2026-10-05, topic: A-Priori }
+  - { lecture: "7.2", date: 2026-10-07, topic: Intro to linear algebra }
+  - { lecture: "8.1", date: 2026-10-12, topic: PageRank }
+  - { lecture: "8.2", date: 2026-10-14, topic: Recommendation systems }
+  - { lecture: "9.1", date: 2026-10-19, topic: Unsupervised learning }
+  - { lecture: "9.2", date: 2026-10-21, topic: K-means }
+  - { lecture: "10.1", date: 2026-10-26, topic: Graphs }
+  - { lecture: "10.2", date: 2026-10-28, topic: SimRank }
+  - { lecture: "11.1", date: 2026-11-02, topic: High-dimensional data }
+  - { date: 2026-11-04, topic: "No class (cancelled)" }
+  - { lecture: "12.1", date: 2026-11-09, topic: Dimensionality reduction and PCA }
+  - { lecture: "12.2", date: 2026-11-11, topic: t-SNE }
+  - { lecture: "13.1", date: 2026-11-16, topic: Classification and regression }
+  - { lecture: "13.2", date: 2026-11-18, topic: Training neural models }
+  - { date: 2026-11-23, topic: Study period }
+  - { date: 2026-11-25, topic: "Thanksgiving break, no class" }
+  - { lecture: "15.1", date: 2026-11-30, topic: Privacy and ethics }
+  - { lecture: "15.2", date: 2026-12-02, topic: Final review }
+  - { date: 2026-12-10, topic: "**Final exam**, 1:30-3:30 PM", highlight: true }
+
+assignments_label: Assignment
+assignments:
+  - { id: HW 1, due: 2026-09-13 }
+  - { id: Project 1, due: 2026-09-27 }
+  - { id: HW 2, due: 2026-10-18 }
+  - { id: HW 3, due: 2026-11-01 }
+  - { id: Project 2, due: 2026-11-01 }
+  - { id: Project 3, due: 2026-11-22 }
+  - { id: HW 4, due: 2026-12-06 }
+
+resources: []
