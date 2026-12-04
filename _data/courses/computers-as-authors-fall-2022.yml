@@ -1,0 +1,30 @@
+slug: computers-as-authors-fall-2022
+code: EN.500.111
+title: "HEART: Computers As Authors"
+term: fall-2022
+term_label: Fall 2022
+start: 2022-08-29
+school: Johns Hopkins University
+type: Undergraduate seminar
+blurb: Can you imagine a future where novels, news articles, and comedy were written by a program? This course will introduce students to text generation from the field of natural language processing in which we will discuss the methods, their applications and ethical implications. The class will include hands-on interaction with new technology to aid in the understanding of its capabilities and limitations.
+
+syllabus: /files/teaching/2022-fall/FA22.EN.500.111.02-syllabus.pdf
+
+schedule_title: Lecture slides
+schedule:
+  - { date: 2022-08-29, topic: Introduction / History of text generation, materials: [{ label: Slides, url: /files/teaching/2022-fall/08-29-22.pdf }] }
+  - { date: 2022-09-12, topic: Language Modeling, materials: [{ label: Slides, url: /files/teaching/2022-fall/09-12-22.pdf }] }
+  - { date: 2022-09-19, topic: "Data: Sources and Representation", materials: [{ label: Slides, url: /files/teaching/2022-fall/09-19-22.pdf }] }
+  - { date: 2022-09-26, topic: "Methods: Embeddings, Seq2seq, models", materials: [{ label: Slides, url: /files/teaching/2022-fall/09-26-22.pdf }] }
+  - { date: 2022-10-03, topic: Evaluation, materials: [{ label: Slides, url: /files/teaching/2022-fall/10-03-22.pdf }] }
+  - { date: 2022-10-10, topic: Ethics, materials: [{ label: Slides, url: /files/teaching/2022-fall/10-10-22.pdf }] }
+  - { date: 2022-10-17, topic: The Application Lifecycle, materials: [{ label: Slides, url: /files/teaching/2022-fall/10-17-22.pdf }] }
+  - { date: 2022-10-24, topic: Huggingface Tutorial, materials: [{ label: Colab notebook, url: "https://colab.research.google.com/drive/1HqHTemQSF03ZflPKjc6ozFepY4yu4hxB?usp=sharing" }] }
+
+resources_title: Demos
+resources:
+  - { title: Eliza, url: "https://www.masswerk.at/elizabot/" }
+  - { title: You Write Text Generator, url: "https://you.com/search?q=how+to+write+well&&fromSearchBar=true&cfr=write&" }
+  - { title: Semantic Scholar TLDRs, url: "https://www.semanticscholar.org/product/tldr" }
+  - { title: Write with Transformer GPT-2, url: "https://transformer.huggingface.co/doc/gpt2-large" }
+  - { title: OpenAI GPT-3, url: "https://beta.openai.com/" }

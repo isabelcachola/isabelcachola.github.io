@@ -1,0 +1,19 @@
+{%- comment -%}
+  A row's links (notes, slides, activity, handout files).
+  Usage: include course-materials.html items=row.materials archived=bool
+  In an archived course, links to files under /files/ become "In archive";
+  outside links (Colab, websites) stay.
+{%- endcomment -%}
+{%- assign in_archive = false -%}
+{%- assign shown = 0 -%}
+{%- for m in include.items -%}
+  {%- assign prefix = m.url | slice: 0, 7 -%}
+  {%- if include.archived and prefix == '/files/' -%}
+    {%- assign in_archive = true -%}
+  {%- else -%}
+    {%- if shown > 0 %} &middot; {% endif -%}
+    <a href="{{ m.url | relative_url }}">{{ m.label }}</a>
+    {%- assign shown = shown | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if in_archive -%}{%- if shown > 0 %} &middot; {% endif %}<span class="in-archive">In archive</span>{%- endif -%}

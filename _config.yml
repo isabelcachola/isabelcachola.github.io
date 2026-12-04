@@ -89,7 +89,7 @@ defaults:
   - scope: { path: "", type: pages }
     values: { layout: page }
   - scope: { path: "", type: teaching }
-    values: { layout: page }
+    values: { layout: course }
   - scope: { path: "", type: publications }
     values: { layout: pub-redirect, sitemap: false }
 

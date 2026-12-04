@@ -1,11 +1,33 @@
 ---
 title: Teaching
 permalink: /teaching/
+wide: true
 ---
-{%- comment -%} Interim list; replaced by the term-grouped design in Phase 5. {%- endcomment -%}
-<ul>
-{%- assign courses = site.teaching | sort: 'date' | reverse %}
-{%- for course in courses %}
-  <li><a href="{{ course.url | relative_url }}">{{ course.title }}</a>, {{ course.venue }}, {{ course.date | date: '%Y' }}</li>
+<div class="intro-row">
+  <p class="lead">Each course has its own site with the syllabus, schedule, lecture materials and assignment handouts.</p>
+  <p class="intro-row__note">Enrolled students: submit work and check grades in Canvas.</p>
+</div>
+
+{%- assign all_courses = '' | split: '' -%}
+{%- for pair in site.data.courses -%}{%- assign all_courses = all_courses | push: pair[1] -%}{%- endfor -%}
+{%- assign all_courses = all_courses | sort: 'start' | reverse -%}
+{%- assign terms = all_courses | group_by: 'term' -%}
+
+{%- for term in terms %}
+{%- assign first = term.items | first -%}
+{%- assign current = false -%}{%- if term.name == site.current_term -%}{%- assign current = true -%}{%- endif -%}
+{%- if forloop.index == 2 or current == false and forloop.first %}
+<h2 class="teaching-earlier">Earlier terms</h2>
+{%- endif %}
+<section class="term{% unless current %} term--past{% endunless %}" aria-labelledby="term-{{ term.name }}">
+  <div class="term__head">
+    {%- if current %}<h2 id="term-{{ term.name }}">{{ first.term_label }}</h2>{% else %}<h3 id="term-{{ term.name }}">{{ first.term_label }}</h3>{% endif %}
+    <div class="term__school">{{ first.school }}</div>
+  </div>
+  {%- assign items = term.items | sort: 'code' %}
+  {%- for course in items %}
+  {%- assign course_page = site.teaching | where: 'course', course.slug | first %}
+  {% include course-row.html course=course page=course_page current=current %}
+  {%- endfor %}
+</section>
 {%- endfor %}
-</ul>

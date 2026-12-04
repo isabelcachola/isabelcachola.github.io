@@ -119,10 +119,10 @@ textbook: Silberschatz, Korth and Sudarshan, *Database System Concepts*, 7th ed.
 reminder: { text: "...", link: "#project", until: 2026-12-08 }
 this_week: []              # optional manual override
 schedule:
-  - { lecture: "13.2", date: 2026-11-30, topic: Transactions, reading: Ch. 17, notes: …, activity: … }
+  - { lecture: "13.2", date: 2026-11-30, topic: Transactions, reading: Ch. 17, materials: [{ label: Notes, url: … }, { label: Activity, url: … }] }
   - { date: 2026-12-02, topic: "Exam 2", note: "covering Lectures 7.1–13.2", review: …, highlight: true }
 assignments:
-  - { id: HW 1, topic: Relational algebra and intro to SQL, due: …, handout: …, submit: canvas }
+  - { id: HW 1, topic: Relational algebra and intro to SQL, due: …, materials: [{ label: PDF, url: … }] }
 project:
   intro: …
   handout: …
@@ -135,7 +135,7 @@ project:
 # archive_size: 4.2 MB
 ```
 
-The matching stub is three lines of front matter: `layout: course`, `course: cosc3337-fall-2026`, `permalink: /teaching/cosc3337-fall-2026/`.
+The live reference is `_data/courses/cosc3337-fall-2026.yml`, which documents every field. The matching stub in `_teaching/` is a few lines of front matter: `title`, `course: cosc3337-fall-2026` and `permalink: /teaching/cosc3337-fall-2026/` (the course layout comes from `_config.yml`).
 
 ### Migrations I'll do
 

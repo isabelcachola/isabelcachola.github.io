@@ -1,0 +1,25 @@
+{%- comment -%} One course on /teaching/. Usage: include course-row.html course=c page=p current=bool {%- endcomment -%}
+{%- assign c = include.course -%}
+{%- assign p = include.page -%}
+{%- assign heading = 'h3' -%}{%- unless include.current -%}{%- assign heading = 'h4' -%}{%- endunless -%}
+<article class="course-row">
+  <div class="course-row__code label">{{ c.code }}</div>
+  <div class="course-row__body">
+    <{{ heading }} class="course-row__title">{% if p %}<a href="{{ p.url | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</{{ heading }}>
+    {%- if c.blurb and include.current %}<p>{{ c.blurb }}</p>{% endif %}
+    <div class="course-row__links">
+      {%- if c.days and include.current %}<span>{{ c.days }}</span>{% endif %}
+      {%- if p %}
+        {%- if c.syllabus %}<a href="{{ p.url | relative_url }}#syllabus">Syllabus<span class="visually-hidden">: {{ c.title }}</span></a>{% endif %}
+        {%- if c.schedule.size > 0 or c.schedule_url %}<a href="{{ p.url | relative_url }}#schedule">Schedule<span class="visually-hidden">: {{ c.title }}</span></a>{% endif %}
+        {%- if c.assignments.size > 0 %}<a href="{{ p.url | relative_url }}#assignments">Assignments<span class="visually-hidden">: {{ c.title }}</span></a>{% endif %}
+      {%- elsif include.current %}
+        <span>Course site coming soon</span>
+      {%- endif %}
+      {%- if c.archived %}<span class="label">Archived</span>{% endif %}
+    </div>
+  </div>
+  {%- if p and include.current %}
+  <a class="btn btn--primary course-row__btn" href="{{ p.url | relative_url }}">Course site<span class="visually-hidden">: {{ c.title }}</span></a>
+  {%- endif %}
+</article>

@@ -1,10 +1,98 @@
-# Course data for one offering. Phase 5 adds the schedule, assignments and
-# project fields; see REDESIGN_PLAN.md section 4 for the full shape.
+# One course offering. Every field except slug, code/title and term is optional:
+# a section with no data is left out of the page. Text fields accept Markdown.
+# Dates are YYYY-MM-DD; "This week", the reminder and the schedule window are
+# worked out from them at build time. Leave a field blank (or delete it) until
+# you have the value; nothing in [BRACKETS] is shown on the page.
+
 slug: cosc3337-fall-2026
 code: COSC 3337
 title: Databases
 term: fall-2026
 term_label: Fall 2026
+start: 2026-08-24          # first day of term; orders terms on /teaching/
 school: St. Edward's University
 blurb: Relational design, SQL, storage and transactions, with a group project building a database-backed application.
 days: Mon / Wed
+
+instructor:
+  name: Dr. Isabel Cachola
+  email: icachola@stedwards.edu
+  office: JBWS 281
+class_time:
+  days: Mondays and Wednesdays
+  time: 3:30-4:45 PM
+  room: JBWS 266
+office_hours:
+  times: Mon 10-11 AM, Thu 11 AM-12 PM
+
+canvas_url:                # TODO: Canvas course URL
+syllabus: /files/teaching/2026-fall/cosc3337/syllabus.pdf
+textbook: Silberschatz, Korth and Sudarshan, *Database System Concepts*, 6th or 7th edition
+
+reminder:
+  text: "the final report is due Monday, Dec 7 at 11:59 PM. Final presentations are Tuesday, Dec 8, 3:45-5:45 PM."
+  link: "#project"
+  until: 2026-12-08        # hidden after this date
+
+# this_week:               # optional manual override for the "This week" box
+#   - Final report due Dec 7, 11:59 PM
+
+schedule_intro: The schedule is tentative; Canvas has the latest dates.
+schedule:
+  - { lecture: "1.1", date: 2026-08-24, topic: Introduction, reading: Ch. 1 }
+  - { lecture: "1.2", date: 2026-08-26, topic: Introduction, reading: Ch. 1 }
+  - { lecture: "2.1", date: 2026-08-31, topic: Intro to the relational model, reading: Ch. 2 }
+  - { lecture: "2.2", date: 2026-09-02, topic: The relational model, reading: Ch. 2 }
+  - { date: 2026-09-07, topic: "Labor Day, no class" }
+  - { lecture: "3.1", date: 2026-09-09, topic: Intro to SQL, reading: Ch. 3-4 }
+  - { date: 2026-09-14, topic: No class }
+  - { lecture: "4.1", date: 2026-09-16, topic: "Intro to SQL, part 2", reading: Ch. 3-4 }
+  - { lecture: "5.1", date: 2026-09-21, topic: ER modeling }
+  - { lecture: "5.2", date: 2026-09-23, topic: Exam 1 review }
+  - { date: 2026-09-28, topic: "**Exam 1**", highlight: true }
+  - { date: 2026-09-30, topic: No class }
+  - { lecture: "7.1", date: 2026-10-05, topic: "ER modeling, continued" }
+  - { lecture: "7.2", date: 2026-10-07, topic: DDL }
+  - { lecture: "8.1", date: 2026-10-12, topic: Database-driven applications }
+  - { lecture: "8.2", date: 2026-10-14, topic: Intro to version control in teams }
+  - { lecture: "9.1", date: 2026-10-19, topic: Enhanced ER modeling }
+  - { lecture: "9.2", date: 2026-10-21, topic: Big data, reading: Ch. 10 }
+  - { lecture: "10.1", date: 2026-10-26, topic: Data storage, reading: Ch. 12-13 }
+  - { lecture: "10.2", date: 2026-10-28, topic: Data storage, reading: Ch. 12-13 }
+  - { lecture: "11.1", date: 2026-11-02, topic: Data storage, reading: Ch. 12-13 }
+  - { date: 2026-11-04, topic: "No class (cancelled)" }
+  - { lecture: "12.1", date: 2026-11-09, topic: Database normalization, reading: Ch. 7 }
+  - { lecture: "12.2", date: 2026-11-11, topic: Database normalization, reading: Ch. 7 }
+  - { lecture: "13.1", date: 2026-11-16, topic: Indexing, reading: Ch. 14 }
+  - { lecture: "13.2", date: 2026-11-18, topic: Transactions, reading: Ch. 17 }
+  - { date: 2026-11-23, topic: Study period }
+  - { lecture: "15.1", date: 2026-11-30, topic: Exam 2 review }
+  - { date: 2026-12-02, topic: "**Exam 2**", highlight: true }
+  - { date: 2026-12-08, topic: "**Final presentations**, 3:45-5:45 PM", highlight: true }
+
+assignments_intro: "Starter code arrives through the [course homework repository](https://github.com/isabelcachola/COSC3337-FA26-homeworks); pull from upstream to get each new homework."
+assignments:
+  - id: HW 1
+    topic: SQL
+    due: 2026-09-22
+  - id: HW 2
+    topic: ER modeling
+    due: 2026-10-18
+  - id: HW 3
+    topic: Applications and big data
+    due: 2026-11-01
+  - id: HW 4
+    topic: Storage and normalization
+    due: 2026-11-22
+
+project:
+  title: Final project
+  intro: In groups, choose a domain, design a database for it, and build an application on top that lets people use the data without writing queries.
+  handout:                 # TODO: project handout and requirements checklist
+  milestones:
+    - { due: 2026-10-11, time: "11:59 PM", title: Checkpoint 1, desc: Groups and idea proposal }
+    - { due: 2026-11-08, time: "11:59 PM", title: Checkpoint 2, desc: ER diagram and relational schema }
+    - { due: 2026-12-07, time: "11:59 PM", title: Final report, desc: Built application and report }
+    - { due: 2026-12-08, time: "3:45-5:45 PM", title: Presentations, desc: In the finals slot }
+
+resources: []

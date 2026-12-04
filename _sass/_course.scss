@@ -1,0 +1,168 @@
+// Course sites: plain, no decoration.
+
+.course-header__inner { padding-top: 0.5rem; padding-bottom: 0.5rem; gap: 0.25rem 1.5rem; }
+.course-header__title {
+  padding: 0.625rem 0;
+  font-family: var(--f-ui);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--c-cream);
+  text-decoration: none;
+}
+.course-header__title:hover { color: var(--c-cream); text-decoration: underline; }
+
+.course-nav { align-items: center; gap: 0 1.375rem; letter-spacing: 0.08em; }
+.site-nav .course-nav__canvas {
+  padding: 0.5rem 0.875rem;
+  background: var(--c-cream);
+  color: var(--c-wine);
+  border-radius: var(--radius);
+  border-bottom: 0;
+  font-weight: 700;
+}
+.site-nav .course-nav__canvas:hover { background: var(--c-white); color: var(--c-wine); }
+
+// Reminder / archive banner under the course header.
+.banner { background: var(--c-ballet); }
+.banner__inner {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  font-family: var(--f-ui);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+}
+.banner a { color: var(--c-wine); }
+
+.course-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding-top: 2.5rem;
+  padding-bottom: 4.5rem;
+}
+.course-main p { margin: 0; }
+
+.course-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 2px solid var(--c-wine);
+}
+.course-title h1 { margin: 0; font-size: clamp(2.375rem, 6vw, 3.25rem); line-height: 1.1; }
+.course-title__crumbs { font-family: var(--f-ui); font-size: 0.875rem; font-weight: 500; }
+.course-title__crumbs a { display: inline-block; padding: 0.625rem 0; }
+.course-title__meta { font-family: var(--f-ui); font-size: var(--fs-ui); font-weight: 500; }
+.course-title .btn { margin-top: 0.75rem; }
+
+.course-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15.625rem, 1fr));
+  gap: 1.5rem 2.5rem;
+  font-family: var(--f-ui);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.course-details h2 { margin: 0 0 0.375rem; font-size: 1.5rem; }
+
+.course-start {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 3rem;
+  padding: 1.5rem 1.75rem;
+}
+.course-start > div { flex: 1 1 18.75rem; min-width: 0; }
+.course-start h2 { margin: 0 0 0.375rem; font-size: 1.5rem; }
+.course-start ul { margin: 0; padding-left: 1.25rem; }
+
+.course-section { display: flex; flex-direction: column; gap: 0.875rem; }
+.course-section > h2 { margin: 0; font-size: 2.125rem; }
+
+// Schedule window: older rows are hidden until "Show the full semester".
+.js .schedule.is-collapsed tr.is-old { display: none; }
+
+.link-button {
+  min-height: var(--tap);
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--c-raspberry);
+  font-family: var(--f-ui);
+  font-size: var(--fs-ui);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.link-button:hover { color: var(--c-wine); }
+
+.in-archive { font-style: italic; }
+
+.milestones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.75rem, 1fr));
+  gap: 1rem;
+}
+.milestone {
+  background: var(--c-white);
+  border-top: 4px solid var(--c-wine);
+  padding: 1rem 1.125rem;
+}
+.milestone.is-upcoming { border-top-color: var(--c-raspberry); }
+.milestone__when { font-size: 0.875rem; }
+.milestone__title { margin: 0; font-family: var(--f-body); font-size: var(--fs-body); font-weight: 600; }
+
+.resource-list { margin: 0; padding-left: 1.25rem; }
+.resource-list li { margin-bottom: 0.25rem; }
+
+.course-footer .site-footer__inner {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  font-family: var(--f-ui);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+}
+
+// /teaching/ index
+.term { margin-top: 2rem; }
+.term__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--c-wine);
+}
+.term__head h2 { margin: 0; font-size: 2rem; }
+.term__head h3 { margin: 0; font-size: 1.625rem; }
+.term__school { font-family: var(--f-ui); font-size: var(--fs-ui); font-weight: 500; }
+
+.teaching-earlier { margin: 3.5rem 0 0; font-size: 2.125rem; }
+.teaching-earlier + .term { margin-top: 1rem; }
+
+.course-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--c-rose);
+}
+.course-row__code { flex: 0 0 7.5rem; padding-top: 0.625rem; font-size: var(--fs-ui); letter-spacing: 0.1em; }
+.course-row__body { flex: 999 1 26.25rem; min-width: 0; display: flex; flex-direction: column; gap: 0.375rem; }
+.course-row__body p { margin: 0; }
+.course-row__title { margin: 0; font-family: var(--f-display); font-size: 1.875rem; line-height: 1.2; }
+.term--past .course-row__title { font-size: 1.5rem; }
+.course-row__title a { color: var(--c-wine); text-decoration: none; }
+.course-row__title a:hover { color: var(--c-raspberry); text-decoration: underline; }
+.course-row__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+  font-family: var(--f-ui);
+  font-size: var(--fs-ui);
+  font-weight: 500;
+}
+.course-row__links a { display: inline-block; padding: 0.625rem 0; }
+.course-row__btn { flex: 0 0 auto; align-self: center; min-height: 3rem; font-size: 1.125rem; }
+.term--past .course-row { padding: 1rem 0; }
