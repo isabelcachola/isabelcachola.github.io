@@ -91,7 +91,7 @@ defaults:
   - scope: { path: "", type: teaching }
     values: { layout: page }
   - scope: { path: "", type: publications }
-    values: { layout: page }
+    values: { layout: pub-redirect, sitemap: false }
 
 sass:
   sass_dir: _sass

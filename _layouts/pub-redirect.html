@@ -1,0 +1,16 @@
+{%- comment -%}
+  Old per-paper pages (/publication/<slug>) now forward to that paper's entry
+  on /publications/, so existing links keep working.
+{%- endcomment -%}
+{%- assign anchor = page.url | split: '/' | last -%}
+{%- capture target %}{{ '/publications/' | relative_url }}#{{ anchor }}{% endcapture -%}
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>{{ page.title }} | {{ site.title }}</title>
+<link rel="canonical" href="{{ '/publications/' | absolute_url }}#{{ anchor }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ target }}">
+<p>This page has moved to <a href="{{ target }}">{{ page.title }}</a> on the publications list.</p>
+<script>location.replace({{ target | jsonify }})</script>
+</html>

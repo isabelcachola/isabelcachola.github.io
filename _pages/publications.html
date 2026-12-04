@@ -1,12 +1,22 @@
 ---
 title: Publications
 permalink: /publications/
+wide: true
 ---
-{%- comment -%} Interim list; replaced by the year-grouped design in Phase 3. {%- endcomment -%}
-<p>* equal contribution &middot; ^ equal advising. Also on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.semantic }}">Semantic Scholar</a>.</p>
-<ul>
-{%- assign pubs = site.publications | sort: 'date' | reverse %}
-{%- for pub in pubs %}
-  <li><a href="{{ pub.paperurl | default: pub.url | relative_url }}">{{ pub.title }}</a>. {{ pub.authors }} <em>{{ pub.venue }}</em>, {{ pub.date | date: '%Y' }}.</li>
+<div class="intro-row">
+  <p class="lead">You can also find my papers on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.semantic }}">Semantic Scholar</a>.</p>
+  <p class="intro-row__note"><span>* equal contribution&nbsp;&nbsp;&middot;</span> <span>^ equal advising</span></p>
+</div>
+
+{%- assign pubs = site.publications | sort: 'date' | reverse -%}
+{%- assign years = pubs | group_by_exp: 'p', "p.date | date: '%Y'" -%}
+{%- for year in years %}
+<section class="year-group" aria-labelledby="y{{ year.name }}">
+  <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+  <div class="year-group__items">
+    {%- for pub in year.items %}
+    {% include pub-entry.html pub=pub %}
+    {%- endfor %}
+  </div>
+</section>
 {%- endfor %}
-</ul>

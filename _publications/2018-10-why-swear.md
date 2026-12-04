@@ -5,9 +5,10 @@ permalink: /publication/2018-10-why-swear
 excerpt: 
 date: 2018-10-01
 venue: 'Conference on Empirical Methods in Natural Language Processing (EMNLP)'
+venue_short: 'EMNLP'
 paperurl: 'https://www.aclweb.org/anthology/D18-1471/'
 awards: 
-authors: 'Eric Holgate, Isabel Cachola, Daniel Preotiuc-Pietro, Jessy Li.'
+authors: 'Eric Holgate, Isabel Cachola, Daniel Preotiuc-Pietro, Jessy Li'
 github: https://github.com/ericholgate/VulgarFunctionsTwitter
 demo: 
 slides: 

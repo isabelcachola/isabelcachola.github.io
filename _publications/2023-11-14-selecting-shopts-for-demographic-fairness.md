@@ -7,7 +7,7 @@ date: 2024-11-15
 venue: 'The Third Workshop on NLP for Positive Impact at EMNLP'
 paperurl: 'https://aclanthology.org/2024.nlp4pi-1.4.pdf'
 awards: 
-authors: 'Carlos Aguirre, Kuleen Sasse, Isabel Cachola,  Mark Dredze.'
+authors: 'Carlos Aguirre, Kuleen Sasse, Isabel Cachola, Mark Dredze'
 github:
 demo: 
 slides: 
