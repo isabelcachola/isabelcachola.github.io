@@ -1,5 +1,5 @@
 slug: artificial-intelligence-fall-2024
-code:
+code: EN.601.464/664
 title: Artificial Intelligence
 term: fall-2024
 term_label: Fall 2024
@@ -8,4 +8,16 @@ school: Johns Hopkins University
 type: Undergraduate and graduate course
 blurb: This course provides a broad introduction to artificial intelligence, its subfields and their applications. Topics include problem-solving approaches, problem spaces and search, planning, probabilistic models, games, multiagent systems, and learning. The class is recommended for all scientists and engineers with a genuine curiosity about the fundamental obstacles to getting machines to perform tasks such as deduction, learning, and planning and navigation.
 
-schedule_url: "https://docs.google.com/spreadsheets/d/1p8OzUGq4bRD-86f3fQokyt0C5dYKZJmG7m76RJrN9Dk/edit?gid=0#gid=0"
+days: Tue / Thu
+
+instructor:
+  name: Isabel Cachola
+class_time:
+  days: Tuesdays and Thursdays
+  time: 1:30-2:45 PM
+  room: Remsen Hall 101
+
+textbook: "Russell and Norvig, *Artificial Intelligence: A Modern Approach*, 4th edition (Prentice Hall, 2021)"
+
+schedule_intro: Eight programming assignments in Python and Jupyter notebooks, three take-home quizzes and five discussion days. There was no midterm or final exam.
+schedule_url: "https://docs.google.com/spreadsheets/d/1p8OzUGq4bRD-86f3fQokyt0C5dYKZJmG7m76RJrN9Dk/edit?gid=0"
