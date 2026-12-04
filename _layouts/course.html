@@ -66,7 +66,6 @@
     <nav class="site-nav course-nav" id="course-nav" aria-label="{{ c.title }}">
       {%- if has_syllabus_box %}<a href="#syllabus">Syllabus</a>{% endif %}
       {%- if has_schedule %}<a href="#schedule">Schedule</a>{% endif %}
-      {%- if c.schedule.size > 0 %}<a href="#lectures">Lectures</a>{% endif %}
       {%- if c.assignments.size > 0 %}<a href="#assignments">Assignments</a>{% endif %}
       {%- if c.project %}<a href="#project">Project</a>{% endif %}
       {%- if c.resources.size > 0 %}<a href="#resources">Resources</a>{% endif %}
