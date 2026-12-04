@@ -1,0 +1,36 @@
+// Design tokens: the only place colors, fonts and spacing are defined.
+// Rose, blush and moss are decoration only: never use them for text.
+
+$bp-menu: 640px; // nav collapses behind "Menu" below this width
+
+:root {
+  // Color
+  --c-offwhite: #FFFCF8;  // page background
+  --c-white:    #FFFFFF;  // cards, tables
+  --c-blush:    #FDE8EC;  // callouts, table headers, highlights
+  --c-ballet:   #F9CFD8;  // title bands, reminder banner
+  --c-rose:     #EE9DB5;  // hairlines, active-nav underline (decoration only)
+  --c-raspberry:#A82C60;  // links, primary buttons
+  --c-wine:     #4A0A1F;  // text, nav bar, footer, secondary buttons
+  --c-cream:    #FFF4D6;  // text on wine
+  --c-moss:     #7A8F3A;  // tape, stars (decoration only)
+
+  // Type
+  --f-display: 'Gloock', Georgia, serif;                    // name, headings, buttons (>= 17px)
+  --f-body:    'Newsreader', Georgia, serif;                // body text
+  --f-ui:      'Hanken Grotesk', system-ui, sans-serif;     // nav, labels, metadata (>= 13px)
+  --f-script:  'Damion', cursive;                           // one decorative word per page
+
+  --fs-body:  1.125rem;   // 18px
+  --fs-small: 1.0625rem;  // 17px
+  --fs-lead:  1.3125rem;  // 21px
+  --fs-ui:    0.9375rem;  // 15px
+  --fs-label: 0.8125rem;  // 13px
+  --lh-body:  1.55;
+
+  // Shape and layout
+  --radius: 4px;
+  --col:    70rem;        // 1120px content column
+  --gutter: 2rem;         // 32px side padding
+  --tap:    2.75rem;      // 44px minimum tap target
+}

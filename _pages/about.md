@@ -1,8 +1,7 @@
 ---
 permalink: /
 title: "About"
-excerpt: "About"
-author_profile: true
+decor: false
 redirect_from: 
   - /about/
   - /about.html

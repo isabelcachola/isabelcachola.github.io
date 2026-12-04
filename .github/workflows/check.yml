@@ -1,0 +1,36 @@
+# Builds the site and checks internal links and image alt text on every pull
+# request and every push to master. It only checks; GitHub Pages still deploys
+# the site with its own classic build.
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build with the GitHub Pages gem set
+        run: bundle exec jekyll build --strict_front_matter
+        env:
+          JEKYLL_ENV: production
+
+      - name: Check internal links and alt text
+        run: >
+          bundle exec htmlproofer ./_site
+          --disable-external
+          --checks Links,Images,Scripts
+          --allow-hash-href
+          --swap-urls "^https\://isabelcachola.com:"
